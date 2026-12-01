@@ -9,10 +9,13 @@ A single static page: plain HTML and images, no build step. Open `index.html` in
 - `index.html`: the whole page (styles are inline; fonts load from Google Fonts: Anton and Archivo)
 - `images/`: logo, crew photos and icons
 
+## Booking
+
+Every booking button opens the shop's Squire page: https://getsquire.com/discover/barbershop/dblock-barbershop-warner-robins
+
 ## Still to fill in
 
 - Service prices and durations (`[PRICE]`, `[__] min`)
-- The Squire booking link for the "Book a chair", "Book with Alex" and "Book on Squire" buttons (they currently jump to the booking section)
 - The shop's Instagram handle in the footer (`[@HANDLE]`)
 - A real map embed in the "Pull up" section (currently a placeholder)
 

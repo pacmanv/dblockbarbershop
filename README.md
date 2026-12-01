@@ -7,7 +7,7 @@ A single static page: plain HTML and images, no build step. Open `index.html` in
 ## Files
 
 - `index.html`: the whole page (styles are inline; fonts load from Google Fonts: Anton and Archivo)
-- `images/`: logo, crew photos and icons
+- `images/`: logo, crew photos, icons and `og-image.jpg` (the 1200×630 picture shown when the link is shared)
 
 ## Booking
 
@@ -16,7 +16,6 @@ Every booking button opens the shop's Squire page: https://getsquire.com/discove
 ## Still to fill in
 
 - Service prices and durations (`[PRICE]`, `[__] min`)
-- The shop's Instagram handle in the footer (`[@HANDLE]`)
 - A real map embed in the "Pull up" section (currently a placeholder)
 
 ## Deploy on Vercel
